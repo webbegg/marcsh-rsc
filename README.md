@@ -162,4 +162,4 @@ The method, the skills and most of their text are the work of **Eric Risco**: [r
 
 ## License
 
-MIT. See `LICENSE`. Eric Risco's copyright notice is kept for the adapted material.
+MIT. See [LICENSE](LICENSE). Eric Risco's copyright notice is kept for the adapted material; [NOTICE.md](NOTICE.md) says what was adapted.
